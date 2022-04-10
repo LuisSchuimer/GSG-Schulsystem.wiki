@@ -6,3 +6,10 @@ I think that there are too few programs in German schools that help students. I 
 
 When will the program come out?
 The program will be out in about a year (2023) but will only be available in German.
+
+
+
+
+
+(C) 2022 
+Luis Schuimer (Netwolff)
