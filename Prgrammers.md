@@ -1,6 +1,6 @@
-At the moment I'm the only one on the project. :(
+At the moment I'm the only one on the projects. :(
 
-(C) 2022 Luis Schuimer (Netwolff)
+(C) 2022 Luis Schuimer (Netwolff and X-Mail Cooperation)
 
 
 
